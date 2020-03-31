@@ -25,32 +25,12 @@ To add it to your form, insert the following into your form.fields:
 The question answer field allows the form to display a non-editable value. This is useful for when you are listing a series of key value pairs about an object without giving the user the ability to change anything. The benefit of this field over a simple disabled input is that the values will not be return in the form submission.
 To add it to your form, insert the following:
 
-```javascript
-{
-  "model": {
-    "question": "answer"
-  },
-  "fields": [
-	{
-      "key": "question",
-      "type": "question-answer",
-      "templateOptions": {
-        "label": "Question"
-      }
-    }
-  ]
-}
-```
-
-However, a normal use case would be to leave the field empty and update it from the angular component. To do so, you would use the following in your component:
-
 JSON file
 
 ```javascript
 {
-  "model": {},
   "fields": [
-	{
+    {
       "key": "question",
       "type": "question-answer",
       "templateOptions": {
@@ -64,9 +44,9 @@ JSON file
 Angular component
 
 ```javascript
-import data from "./edit.json";
-schema = data;
-schema.model["question"] = "answer";
+import { fields } from "./edit.json";
+fields = fields;
+model["question"] = "answer";
 ```
 
 ## Question Answer Action Field
@@ -78,9 +58,8 @@ JSON file
 
 ```javascript
 {
-  "model": {},
   "fields": [
-	{
+    {
       "key": "question",
       "type": "question-answer-action",
       "templateOptions": {
@@ -94,10 +73,18 @@ JSON file
 Angular component
 
 ```javascript
-import data from "./edit.json";
-schema = data;
-schema.model["question"] = {
+import { fields } from "./edit.json";
+fields = fields;
+model["question"] = {
   value: "answer",
   action: () => console.log("action")
 };
+```
+
+## Checkbox Input
+
+Checkbox input is a simple wrapper so inline the checkbox and apply some custom styling. To add it to your form, insert the following:
+
+```javascript
+
 ```
