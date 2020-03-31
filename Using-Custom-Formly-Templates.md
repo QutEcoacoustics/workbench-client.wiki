@@ -86,5 +86,16 @@ model["question"] = {
 Checkbox input is a simple wrapper so inline the checkbox and apply some custom styling. To add it to your form, insert the following:
 
 ```javascript
-
+{
+  "fields": [
+     {
+      "key": "checkbox",
+      "type": "checkbox",
+      "wrappers": ["form-field-horizontal"],
+      "templateOptions": {
+        "label": "Checkbox"
+      }
+    }
+  ]
+}
 ```
