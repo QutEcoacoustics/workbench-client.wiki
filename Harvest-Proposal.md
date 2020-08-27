@@ -9,18 +9,33 @@ A set of harvest pages are proposed to simplify the process of bulk uploading au
 4. Harvest: This is an automated process where the uploaded audio files are harvested into the ecosounds dataset
 5. Summary: This is where the user is given a final summary of what has occurred
 
-Below are some images/gifs which display how this process would work:
+Below are some videos and images to help visualise this process:
+
+## Video
+
+![Video Tour](https://github.com/QutEcoacoustics/workbench-client/blob/wiki-images/wiki/harvest/recording.gif)
 
 ## Explanation
 
+![Explanation Page](https://github.com/QutEcoacoustics/workbench-client/blob/wiki-images/wiki/harvest/explanation.png)
+
 ## Credentials
+
+![Explanation Page](https://github.com/QutEcoacoustics/workbench-client/blob/wiki-images/wiki/harvest/credentials.png)
 
 ## Check
 
+![Explanation Page](https://github.com/QutEcoacoustics/workbench-client/blob/wiki-images/wiki/harvest/check.png)
+
 ## Review
+
+![Explanation Page](https://github.com/QutEcoacoustics/workbench-client/blob/wiki-images/wiki/harvest/review.png)
 
 ## Harvest
 
+![Explanation Page](https://github.com/QutEcoacoustics/workbench-client/blob/wiki-images/wiki/harvest/harvest.png)
+
 ## Summary
 
+![Explanation Page](https://github.com/QutEcoacoustics/workbench-client/blob/wiki-images/wiki/harvest/summary.png)
 
