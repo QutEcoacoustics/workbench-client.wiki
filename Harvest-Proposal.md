@@ -13,29 +13,29 @@ Below are some videos and images to help visualise this process:
 
 ## Video
 
-![Video Tour](https://github.com/QutEcoacoustics/workbench-client/blob/wiki-images/wiki/harvest/recording.gif)
+![Video Tour](https://github.com/QutEcoacoustics/workbench-client/blob/master/wiki/harvest/recording.gif)
 
 ## Explanation
 
-![Explanation Page](https://github.com/QutEcoacoustics/workbench-client/blob/wiki-images/wiki/harvest/explanation.png)
+![Explanation Page](https://github.com/QutEcoacoustics/workbench-client/blob/master/wiki/harvest/explanation.png)
 
 ## Credentials
 
-![Explanation Page](https://github.com/QutEcoacoustics/workbench-client/blob/wiki-images/wiki/harvest/credentials.png)
+![Explanation Page](https://github.com/QutEcoacoustics/workbench-client/blob/master/wiki/harvest/credentials.png)
 
 ## Check
 
-![Explanation Page](https://github.com/QutEcoacoustics/workbench-client/blob/wiki-images/wiki/harvest/check.png)
+![Explanation Page](https://github.com/QutEcoacoustics/workbench-client/blob/master/wiki/harvest/check.png)
 
 ## Review
 
-![Explanation Page](https://github.com/QutEcoacoustics/workbench-client/blob/wiki-images/wiki/harvest/review.png)
+![Explanation Page](https://github.com/QutEcoacoustics/workbench-client/blob/master/wiki/harvest/review.png)
 
 ## Harvest
 
-![Explanation Page](https://github.com/QutEcoacoustics/workbench-client/blob/wiki-images/wiki/harvest/harvest.png)
+![Explanation Page](https://github.com/QutEcoacoustics/workbench-client/blob/master/wiki/harvest/harvest.png)
 
 ## Summary
 
-![Explanation Page](https://github.com/QutEcoacoustics/workbench-client/blob/wiki-images/wiki/harvest/summary.png)
+![Explanation Page](https://github.com/QutEcoacoustics/workbench-client/blob/master/wiki/harvest/summary.png)
 
