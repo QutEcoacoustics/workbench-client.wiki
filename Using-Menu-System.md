@@ -101,21 +101,7 @@ export const <menu_name>MenuItem = MenuAction({
 ```
 ## Default Values
 
-There are a number of default values you may use to create consistency across the website.
-
-Default icons:
-
-- New (`defaultNewIcon`)
-- Edit (`defaultEditIcon`)
-- Delete (`defaultDeleteIcon`)
-- Permissions (`defaultPermissionsIcon`)
-
-Default predicates:
-
-- Guest User (`isGuestPredicate`)
-- Logged in User (`isLoggedInPredicate`)
-- Owner of current model User (`isOwnerPredicate`)
-- Admin User (`isAdminPredicate`)
+There are a number of default values you may use to create consistency across the website. These can be found in the `src/app/app.menus.ts` file and includes some default icons, and default predicates to be used by the menu system.
 
 ## Implementing Page Components
 
@@ -125,30 +111,32 @@ To create a component which can be used by MenuRoutes, it must be a page compone
 import { PageComponent } from "src/app/helpers/page/pageComponent";
 import { Page } from "src/app/helpers/page/pageDecorator";
 
-@Page({
-  category: <Component Category>Category,
-  menus: {
-    actions: List([<Component Action List>]),
-    links: List([<Component Link List>]),
-    actionsWidget: new WidgetMenuItem(<Widget Component>, {<Widget Details>}),
-    linksWidget: new WidgetMenuItem(<Widget Component>, {<Widget Details>})
-  },
-  self: <Component Name>MenuItem
-})
 @Component({
-  <Component Details>
+  selector: "baw-mock"
 })
-export class <Component Name>Component extends PageComponent {
+class MockComponent extends PageComponent {
   constructor() {
     super();
   }
 }
+
+MockComponent.linkComponentToPageInfo({
+  category: mockCategory,
+  menus: {
+    actions: List([]),
+    links: List([]),
+    actionsWidgets: List([new WidgetMenuItem(MockWidgetComponent, {})]),
+    linksWidgets: List([new WidgetMenuItem(MockWidgetComponent, {})])
+  },
+  resolvers: { "projects": projectResolvers.list }
+}).andMenuRoute(mockComponentMenuItem);
+
+export { MockComponent }
 ```
 
 Things to check:
 
 - Did you extend PageComponent?
 - Did you call `super()` in the constructor?
-- Did you call the `@Page` decorator?
+- Did you call both `linkComponentToPageInfo` and `andMenuRoute` in order, and export the modified class?
 - Check your imports to ensure no import file paths end in '.js'
-- Ensure any parameter routes are the last defined for its parent route (related to issue [#12](https://github.com/QutEcoacoustics/workbench-client/issues/12))
