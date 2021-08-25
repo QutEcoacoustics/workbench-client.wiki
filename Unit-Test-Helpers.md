@@ -1,102 +1,56 @@
 ## BAW Services
 
-  ```javascript
-  TestBed.configureTestingModule({
-    providers: [...testBawServices]
+  ```typescript
+  createComponentFactory({
+    component: MockComponent,
+    imports: [MockBawApiModule],
   });
   ```
 
 ## App Config Service
 
-  ```javascript
-  TestBed.configureTestingModule({
-    providers: [...testAppInitializer]
+  ```typescript
+  createComponentFactory({
+    component: MockComponent,
+    imports: [MockAppConfigModule],
   });
-  ```
-
-## HTTP Interceptor
-
-  ```javascript
-  TestBed.configureTestingModule({
-    providers: [...testAppInitializer]
-  });
-  ```
-
-## HTTP Requests
-
-  ```javascript
-  let httpMock: HttpTestingController;
-
-  beforeEach(() => {
-    TestBed.configureTestingModule({
-      imports: [HttpClientTestingModule]
-    });
-
-    httpMock = TestBed.get(HttpTestingController);
-  });
-
-  afterEach(() => {
-    httpMock.verify();
-  });
-  ```
-
-## Session Storage
-
-  ```javascript
-  beforeEach(() => {
-    Object.defineProperty(window, "sessionStorage", {
-      value: mockSessionStorage
-    });
-  }
-
-  afterEach(() => {
-    sessionStorage.clear();
-  })
   ```
 
 ## Formly
 
-  ```javascript
-  TestBed.configureTestingModule({
-    imports: [
-      FormlyModule.forRoot(formlyRoot)
-    ]
-  });
-
-  beforeEach(() => {
-    // Clear form component schema. Eg:
-    component.schema.model = { edit: {} };
+  ```typescript
+  createComponentFactory({
+    component: MockComponent,
+    imports: [...testFormImports],
+    declarations: [FormComponent],
+    mocks: [ToastrService],
   });
   ```
 
 ## General
 - Have you added `SharedModule`?
 
-    ```javascript
-    TestBed.configureTestingModule({
-      imports: [SharedModule]
+    ```typescript
+    createComponentFactory({
+      component: MockComponent,
+      imports: [SharedModule],
     });
     ```
 
-- If the component has any form of routing (including `ActivatedRoute`):
+- If the component uses any directives, but cannot import the `SharedModule`
 
-    ```javascript
-    TestBed.configureTestingModule({
-      imports: [RouterTestingModule]
+    ```typescript
+    createComponentFactory({
+      component: MockComponent,
+      imports: [DirectivesModule],
     });
     ```
 
 - Need to change the size of the browser?
 
-  - Prepend the unit test file with the following:
-
-    ```javascript
-    /// <reference types="karma-viewport" />
-    ```
-
   - Set the size of the window using the following options (sizes relate to bootstrap):
 
-    ```javascript
+    ```typescript
     viewport.set("extra-large");
     viewport.set("large");
     viewport.set("medium");
